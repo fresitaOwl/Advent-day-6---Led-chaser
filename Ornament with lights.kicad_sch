@@ -2875,7 +2875,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" ""
 			(at 228.6 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -2966,7 +2966,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D7.5mm_W2.5mm_P5.00mm"
+		(property "Footprint" ""
 			(at 138.43 108.9152 0)
 			(hide yes)
 			(show_name no)
@@ -3124,7 +3124,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" ""
 			(at 228.6 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3215,7 +3215,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" ""
 			(at 228.6 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -3306,7 +3306,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" ""
 			(at 228.6 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -4071,7 +4071,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" ""
 			(at 228.6 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4240,7 +4240,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" ""
 			(at 228.6 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -4413,7 +4413,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" ""
 			(at 228.6 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -4504,7 +4504,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
+		(property "Footprint" ""
 			(at 165.1 75.2348 0)
 			(hide yes)
 			(show_name no)
@@ -4584,7 +4584,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" ""
 			(at 228.6 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -4675,7 +4675,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" ""
 			(at 228.6 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4766,7 +4766,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D3.0mm"
+		(property "Footprint" ""
 			(at 228.6 132.08 0)
 			(hide yes)
 			(show_name no)
