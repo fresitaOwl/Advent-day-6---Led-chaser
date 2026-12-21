@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "hole") (type "KiCad") (uri "${KIPRJMOD}/hole.pretty") (options "") (descr ""))
+	(lib (name "image") (type "KiCad") (uri "C:/Users/Fresita/Documents/HACKCLUB/image") (options "") (descr ""))
+)
